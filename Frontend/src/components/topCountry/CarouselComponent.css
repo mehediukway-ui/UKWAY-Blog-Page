@@ -1,0 +1,169 @@
+
+
+.slick-prev{
+    height: 40px;
+    border-radius: 50%;
+    width: 40px;
+    background-color: white;
+    margin-left: 10px;
+    border: none;
+    font-size: 0;
+    line-height: 0;
+    position: absolute;
+    top: 50%;
+    transform: translateY(-50%);
+    cursor: pointer;
+    z-index: 1000;
+  }
+  .slick-next {
+    height: 40px;
+    border-radius: 50%;
+    width: 40px;
+    background-color: white;
+    margin-right: 10px;
+    border: none;
+    font-size: 0;
+    line-height: 0;
+    position: absolute;
+    top: 50%;
+    transform: translateY(-50%);
+    cursor: pointer;
+    z-index: 1000;
+  
+  }
+  .slick-next:hover{
+   background-color: white;
+  }
+  .slick-prev:hover{
+    background-color: white;
+   }
+  .slick-prev {
+    left: -40px;
+    background-color: white;
+  }
+  
+  .slick-next {
+    right: -40px;
+    background-color: white;
+  
+  }
+  
+  .slick-prev:before{
+    content: "";
+    display: inline-block;
+    width: 13px;
+    height: 13px;
+    border-top: 3px solid black;
+    border-right: 3px solid black;
+    transition: all 0.3s ease;
+    transform: rotate(-135deg);
+  }
+  .slick-next:before {
+    content: "";
+    display: inline-block;
+    width: 13px;
+    height: 13px;
+    border-top: 3px solid black;
+    border-right: 3px solid black;
+    transition: all 0.3s ease;
+    transform: rotate(45deg);
+  }
+  
+  .slick-prev:hover:before,
+  .slick-next:hover:before {
+    border-top-color: red;
+    border-right-color: red;
+    background-color: white;
+    
+  }
+  
+  /* CarouselComponent.css */
+  .overlay {
+    position: absolute;
+    bottom: 0;
+    left: 0;
+    width: 100%;
+    background: rgba(0, 0, 0, 0.5); /* Black overlay with 50% opacity */
+    padding: 40px;
+    height: 30px;
+    text-align: center;
+    color: white;
+  }
+  /* styles.css */
+  .slick-prev{
+    height: 40px;
+    border-radius: 50%;
+    width: 40px;
+    background-color: white;
+    margin-left: 10px;
+    border: none;
+    font-size: 0;
+    line-height: 0;
+    position: absolute;
+    top: 50%;
+    transform: translateY(-50%);
+    cursor: pointer;
+    z-index: 1000;
+  }
+  .slick-next {
+    height: 40px;
+    border-radius: 50%;
+    width: 40px;
+    background-color: white;
+    margin-right: 10px;
+    border: none;
+    font-size: 0;
+    line-height: 0;
+    position: absolute;
+    top: 50%;
+    transform: translateY(-50%);
+    cursor: pointer;
+    z-index: 1000;
+  
+  }
+  .slick-next:hover{
+   background-color: white;
+  }
+  .slick-prev:hover{
+    background-color: white;
+   }
+  .slick-prev {
+    left: -40px;
+    background-color: white;
+  }
+  
+  .slick-next {
+    right: -40px;
+    background-color: white;
+  
+  }
+  
+  .slick-prev:before{
+    content: "";
+    display: inline-block;
+    width: 13px;
+    height: 13px;
+    border-top: 3px solid black;
+    border-right: 3px solid black;
+    transition: all 0.3s ease;
+    transform: rotate(-135deg);
+  }
+  .slick-next:before {
+    content: "";
+    display: inline-block;
+    width: 13px;
+    height: 13px;
+    border-top: 3px solid black;
+    border-right: 3px solid black;
+    transition: all 0.3s ease;
+    transform: rotate(45deg);
+  }
+  
+  .slick-prev:hover:before,
+  .slick-next:hover:before {
+    border-top-color: red;
+    border-right-color: red;
+    background-color: white;
+    
+  }
+  

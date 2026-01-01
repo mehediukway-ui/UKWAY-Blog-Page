@@ -1,0 +1,16 @@
+version: "3.8"
+
+services:
+  ukway-frontend:
+    container_name: ukway-frontend
+    image: ukway-frontend:stable
+    restart: unless-stopped
+    build:
+      context: ./
+      dockerfile: Dockerfile
+      target: deploy
+    environment:
+      NEXT_PUBLIC_BACKEND_URL: https://ukwayec.co.uk/api
+      PORT: 3001
+    ports:
+      - 3001:3001

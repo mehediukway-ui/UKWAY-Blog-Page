@@ -1,0 +1,4 @@
+.ant-upload-wrapper.large-preview > div > div {
+  width: 100% !important;
+  height: 130px !important;
+}

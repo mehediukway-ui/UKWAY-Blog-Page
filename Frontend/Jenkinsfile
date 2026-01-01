@@ -1,0 +1,38 @@
+pipeline {
+    agent any
+
+    stages {
+        stage("Clone Code") {
+            steps {
+                echo "Cloning the code"
+                git url: "https://gitlab.com/factoryze1/ukway/ukway-frontend.git", branch: "main"
+            }
+        }
+
+        stage("Build Client Image") {
+            steps {
+                echo "Building the client image"
+                script {
+                    sh "docker compose build"
+                }
+            }
+        }
+
+        stage("Deploy") {
+            steps {
+                echo "Deploying the containers"
+                sh "docker compose up -d"
+                sh "docker compose restart"
+            }
+        }
+    }
+
+    post {
+        success {
+            echo 'Frontend deployment successful!'
+        }
+        failure {
+            echo 'Frontend deployment failed!'
+        }
+    }
+}
